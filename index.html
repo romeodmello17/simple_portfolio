@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rahul.Dev | Portfolio</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- AOS Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav class="navbar">
+        <a href="#" class="logo">Rahul.Dev</a>
+
+        <!-- Hamburger -->
+        <div class="hamburger" id="hamburger">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="about" class="hero-section">
+      <div class="hero-content" data-aos="fade-up">
+        <div class="hero-img">
+          <img src="assets/images/RahulAmbavane.jpeg" alt="Profile" />
+        </div>
+
+        <div class="hero-text">
+          <h1>Hi, I'm <span>Rahul Ambavane</span></h1>
+          <p class="sub-title">
+            Frontend Developer • Java Developer • Web Designer
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn primary-btn">
+              <i class="fa-solid fa-arrow-right"></i> View My Work
+            </a>
+
+            <a href="#contact" class="btn outline-btn">
+              <i class="fa-regular fa-envelope"></i> Get In Touch
+            </a>
+
+            <a href="assets/RahulAmbavane.pdf" class="btn resume-btn" download>
+              <i class="fa-solid fa-file-lines"></i> Download Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2 class="section-title">Projects</h2>
+
+      <div class="project-grid">
+        <div class="project-card" data-aos="zoom-in">
+          <h3>Loan Samadhan Website</h3>
+          <p>Responsive finance website using HTML, CSS, JS & Bootstrap.</p>
+          <a href="#" class="project-btn">View Project</a>
+        </div>
+
+        <div class="project-card" data-aos="zoom-in">
+          <h3>Student Attendance System</h3>
+          <p>
+            Java + J2EE + Servlet + Maven project for attendance management.
+          </p>
+          <a href="#" class="project-btn">View Project</a>
+        </div>
+
+        <div class="project-card" data-aos="zoom-in">
+          <h3>Blood Bank Management</h3>
+          <p>PHP project integrating Oracle Database with CRUD operations.</p>
+          <a href="#" class="project-btn">View Project</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2 class="section-title">Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card" data-aos="fade-right">
+          <h3>Frontend</h3>
+          <p>HTML • CSS • JavaScript • Bootstrap</p>
+        </div>
+
+        <div class="skill-card" data-aos="fade-left">
+          <h3>Backend</h3>
+          <p>Java • J2EE • Servlet • JSP</p>
+        </div>
+
+        <div class="skill-card" data-aos="fade-right">
+          <h3>Database</h3>
+          <p>Oracle • PostgreSQL • MySQL</p>
+        </div>
+
+        <div class="skill-card" data-aos="fade-left">
+          <h3>Tools</h3>
+          <p>Git • GitHub • Maven • VS Code</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <h2 class="section-title">Experience</h2>
+
+      <div class="experience-card" data-aos="fade-up">
+        <h3>Java Developer – Self Projects</h3>
+        <p>2024 – Present</p>
+        <ul>
+          <li>Developed 3 major real-world projects using Java & J2EE.</li>
+          <li>
+            Integrated Oracle & PostgreSQL databases with CRUD operations.
+          </li>
+          <li>Designed responsive UI screens for multiple applications.</li>
+        </ul>
+      </div>
+
+      <div class="experience-card" data-aos="fade-up">
+        <h3>Frontend Developer – Freelance</h3>
+        <p>2023 – 2024</p>
+        <ul>
+          <li>Created professional websites for small businesses.</li>
+          <li>Optimized UI/UX for better user interactions.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h2 class="section-title">Contact</h2>
+
+      <form class="contact-form" data-aos="fade-up">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="btn primary-btn">Send Message</button>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2025 Rahul Ambavane. All Rights Reserved.</p>
+
+      <div class="footer-links">
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </footer>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+
+    <!-- Mobile Menu JS -->
+    <script>
+      const hamburger = document.getElementById("hamburger");
+      const navLinks = document.getElementById("nav-links");
+
+      hamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>
